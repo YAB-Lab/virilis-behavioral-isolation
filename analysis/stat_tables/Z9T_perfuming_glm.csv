@@ -1,0 +1,5 @@
+term,statistic,df,p.value,sig
+(Intercept),24.676,1,6.78 x 10^-7,***
+male,5.983,1,0.014,*
+female,64.11,3,7.78 x 10^-14,***
+male:female,42.773,3,2.75 x 10^-9,***

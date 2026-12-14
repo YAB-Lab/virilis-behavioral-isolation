@@ -1,0 +1,721 @@
+﻿male,female,tarsi,ID,replicate,mate
+vir,vir,intact,1,1,Y
+vir,vir,intact,2,1,Y
+vir,vir,intact,3,1,Y
+vir,vir,intact,4,1,Y
+vir,vir,intact,5,1,Y
+vir,vir,intact,6,1,Y
+vir,vir,intact,7,1,Y
+vir,vir,intact,8,1,Y
+vir,vir,intact,9,1,Y
+vir,vir,intact,10,1,Y
+vir,vir,intact,11,1,Y
+vir,vir,intact,12,1,Y
+vir,vir,intact,13,1,Y
+vir,vir,intact,14,1,Y
+vir,vir,intact,15,1,Y
+vir,vir,intact,16,1,Y
+vir,vir,intact,17,1,Y
+vir,vir,intact,18,1,Y
+vir,vir,intact,19,1,Y
+vir,vir,intact,20,1,Y
+vir,vir,removed,1,1,N
+vir,vir,removed,2,1,Y
+vir,vir,removed,3,1,Y
+vir,vir,removed,4,1,Y
+vir,vir,removed,5,1,Y
+vir,vir,removed,6,1,Y
+vir,vir,removed,7,1,Y
+vir,vir,removed,8,1,Y
+vir,vir,removed,9,1,Y
+vir,vir,removed,10,1,Y
+vir,vir,removed,11,1,Y
+vir,vir,removed,12,1,Y
+vir,vir,removed,13,1,Y
+vir,vir,removed,14,1,Y
+vir,vir,removed,15,1,Y
+vir,vir,removed,16,1,Y
+vir,vir,removed,17,1,Y
+vir,vir,removed,18,1,Y
+vir,vir,removed,19,1,Y
+vir,vir,removed,20,1,Y
+vir,vir,first segment,1,1,Y
+vir,vir,first segment,2,1,Y
+vir,vir,first segment,3,1,Y
+vir,vir,first segment,4,1,Y
+vir,vir,first segment,5,1,Y
+vir,vir,first segment,6,1,Y
+vir,vir,first segment,7,1,Y
+vir,vir,first segment,8,1,Y
+vir,vir,first segment,9,1,Y
+vir,vir,first segment,10,1,Y
+vir,vir,first segment,11,1,Y
+vir,vir,first segment,12,1,Y
+vir,vir,first segment,13,1,Y
+vir,vir,first segment,14,1,Y
+vir,vir,first segment,15,1,Y
+vir,vir,first segment,16,1,Y
+vir,vir,first segment,17,1,Y
+vir,vir,first segment,18,1,Y
+vir,vir,first segment,19,1,Y
+vir,vir,first segment,20,1,Y
+vir,nov,intact,1,1,N
+vir,nov,intact,2,1,N
+vir,nov,intact,3,1,N
+vir,nov,intact,4,1,N
+vir,nov,intact,5,1,N
+vir,nov,intact,6,1,N
+vir,nov,intact,7,1,N
+vir,nov,intact,8,1,N
+vir,nov,intact,9,1,N
+vir,nov,intact,10,1,Y
+vir,nov,intact,11,1,N
+vir,nov,intact,12,1,N
+vir,nov,intact,13,1,N
+vir,nov,intact,14,1,N
+vir,nov,intact,15,1,N
+vir,nov,intact,16,1,N
+vir,nov,intact,17,1,N
+vir,nov,intact,18,1,N
+vir,nov,intact,19,1,N
+vir,nov,intact,20,1,N
+vir,nov,removed,1,1,Y
+vir,nov,removed,2,1,N
+vir,nov,removed,3,1,Y
+vir,nov,removed,4,1,Y
+vir,nov,removed,5,1,N
+vir,nov,removed,6,1,Y
+vir,nov,removed,7,1,N
+vir,nov,removed,8,1,Y
+vir,nov,removed,9,1,Y
+vir,nov,removed,10,1,Y
+vir,nov,removed,11,1,Y
+vir,nov,removed,12,1,Y
+vir,nov,removed,13,1,N
+vir,nov,removed,14,1,Y
+vir,nov,removed,15,1,Y
+vir,nov,removed,16,1,Y
+vir,nov,removed,17,1,N
+vir,nov,removed,18,1,Y
+vir,nov,removed,19,1,Y
+vir,nov,removed,20,1,Y
+vir,nov,first segment,1,1,Y
+vir,nov,first segment,2,1,Y
+vir,nov,first segment,3,1,Y
+vir,nov,first segment,4,1,N
+vir,nov,first segment,5,1,Y
+vir,nov,first segment,6,1,Y
+vir,nov,first segment,7,1,Y
+vir,nov,first segment,8,1,Y
+vir,nov,first segment,9,1,N
+vir,nov,first segment,10,1,Y
+vir,nov,first segment,11,1,Y
+vir,nov,first segment,12,1,N
+vir,nov,first segment,13,1,Y
+vir,nov,first segment,14,1,Y
+vir,nov,first segment,15,1,N
+vir,nov,first segment,16,1,N
+vir,nov,first segment,17,1,Y
+vir,nov,first segment,18,1,Y
+vir,nov,first segment,19,1,Y
+vir,nov,first segment,20,1,Y
+vir,vir,intact,21,2,Y
+vir,vir,intact,22,2,Y
+vir,vir,intact,23,2,Y
+vir,vir,intact,24,2,Y
+vir,vir,intact,25,2,Y
+vir,vir,intact,26,2,Y
+vir,vir,intact,27,2,Y
+vir,vir,intact,28,2,Y
+vir,vir,intact,29,2,Y
+vir,vir,intact,30,2,Y
+vir,vir,intact,31,2,Y
+vir,vir,intact,32,2,Y
+vir,vir,intact,33,2,Y
+vir,vir,intact,34,2,Y
+vir,vir,intact,35,2,Y
+vir,vir,intact,36,2,Y
+vir,vir,intact,37,2,Y
+vir,vir,intact,38,2,Y
+vir,vir,intact,39,2,Y
+vir,vir,intact,40,2,Y
+vir,vir,removed,21,2,Y
+vir,vir,removed,22,2,Y
+vir,vir,removed,23,2,Y
+vir,vir,removed,24,2,Y
+vir,vir,removed,25,2,Y
+vir,vir,removed,26,2,Y
+vir,vir,removed,27,2,Y
+vir,vir,removed,28,2,Y
+vir,vir,removed,29,2,Y
+vir,vir,removed,30,2,Y
+vir,vir,removed,31,2,Y
+vir,vir,removed,32,2,Y
+vir,vir,removed,33,2,Y
+vir,vir,removed,34,2,N
+vir,vir,removed,35,2,Y
+vir,vir,removed,36,2,Y
+vir,vir,removed,37,2,Y
+vir,vir,removed,38,2,Y
+vir,vir,removed,39,2,Y
+vir,vir,removed,40,2,Y
+vir,vir,first segment,21,2,Y
+vir,vir,first segment,22,2,Y
+vir,vir,first segment,23,2,Y
+vir,vir,first segment,24,2,Y
+vir,vir,first segment,25,2,Y
+vir,vir,first segment,26,2,N
+vir,vir,first segment,27,2,Y
+vir,vir,first segment,28,2,Y
+vir,vir,first segment,29,2,Y
+vir,vir,first segment,30,2,Y
+vir,vir,first segment,31,2,N
+vir,vir,first segment,32,2,Y
+vir,vir,first segment,33,2,N
+vir,vir,first segment,34,2,Y
+vir,vir,first segment,35,2,Y
+vir,vir,first segment,36,2,Y
+vir,vir,first segment,37,2,Y
+vir,vir,first segment,38,2,Y
+vir,vir,first segment,39,2,Y
+vir,vir,first segment,40,2,N
+vir,nov,intact,21,2,N
+vir,nov,intact,22,2,Y
+vir,nov,intact,23,2,N
+vir,nov,intact,24,2,N
+vir,nov,intact,25,2,N
+vir,nov,intact,26,2,N
+vir,nov,intact,27,2,N
+vir,nov,intact,28,2,N
+vir,nov,intact,29,2,N
+vir,nov,intact,30,2,Y
+vir,nov,intact,31,2,N
+vir,nov,intact,32,2,Y
+vir,nov,intact,33,2,N
+vir,nov,intact,34,2,N
+vir,nov,intact,35,2,N
+vir,nov,intact,36,2,N
+vir,nov,intact,37,2,N
+vir,nov,intact,38,2,N
+vir,nov,intact,39,2,N
+vir,nov,intact,40,2,Y
+vir,nov,removed,21,2,Y
+vir,nov,removed,22,2,Y
+vir,nov,removed,23,2,N
+vir,nov,removed,24,2,Y
+vir,nov,removed,25,2,Y
+vir,nov,removed,26,2,N
+vir,nov,removed,27,2,N
+vir,nov,removed,28,2,Y
+vir,nov,removed,29,2,N
+vir,nov,removed,30,2,Y
+vir,nov,removed,31,2,Y
+vir,nov,removed,32,2,Y
+vir,nov,removed,33,2,Y
+vir,nov,removed,34,2,N
+vir,nov,removed,35,2,N
+vir,nov,removed,36,2,Y
+vir,nov,removed,37,2,Y
+vir,nov,removed,38,2,Y
+vir,nov,removed,39,2,Y
+vir,nov,removed,40,2,N
+vir,nov,first segment,21,2,N
+vir,nov,first segment,22,2,N
+vir,nov,first segment,23,2,Y
+vir,nov,first segment,24,2,Y
+vir,nov,first segment,25,2,Y
+vir,nov,first segment,26,2,Y
+vir,nov,first segment,27,2,N
+vir,nov,first segment,28,2,Y
+vir,nov,first segment,29,2,Y
+vir,nov,first segment,30,2,Y
+vir,nov,first segment,31,2,Y
+vir,nov,first segment,32,2,Y
+vir,nov,first segment,33,2,N
+vir,nov,first segment,34,2,Y
+vir,nov,first segment,35,2,Y
+vir,nov,first segment,36,2,Y
+vir,nov,first segment,37,2,Y
+vir,nov,first segment,38,2,Y
+vir,nov,first segment,39,2,Y
+vir,nov,first segment,40,2,Y
+vir,vir,intact,41,3,Y
+vir,vir,intact,42,3,Y
+vir,vir,intact,43,3,Y
+vir,vir,intact,44,3,Y
+vir,vir,intact,45,3,Y
+vir,vir,intact,46,3,Y
+vir,vir,intact,47,3,Y
+vir,vir,intact,48,3,Y
+vir,vir,intact,49,3,Y
+vir,vir,intact,50,3,Y
+vir,vir,intact,51,3,Y
+vir,vir,intact,52,3,Y
+vir,vir,intact,53,3,Y
+vir,vir,intact,54,3,Y
+vir,vir,intact,55,3,Y
+vir,vir,intact,56,3,Y
+vir,vir,intact,57,3,Y
+vir,vir,intact,58,3,Y
+vir,vir,intact,59,3,Y
+vir,vir,intact,60,3,Y
+vir,vir,removed,41,3,Y
+vir,vir,removed,42,3,Y
+vir,vir,removed,43,3,N
+vir,vir,removed,44,3,Y
+vir,vir,removed,45,3,Y
+vir,vir,removed,46,3,Y
+vir,vir,removed,47,3,Y
+vir,vir,removed,48,3,Y
+vir,vir,removed,49,3,Y
+vir,vir,removed,50,3,Y
+vir,vir,removed,51,3,Y
+vir,vir,removed,52,3,N
+vir,vir,removed,53,3,Y
+vir,vir,removed,54,3,N
+vir,vir,removed,55,3,Y
+vir,vir,removed,56,3,Y
+vir,vir,removed,57,3,Y
+vir,vir,removed,58,3,Y
+vir,vir,removed,59,3,Y
+vir,vir,removed,60,3,Y
+vir,vir,first segment,41,3,Y
+vir,vir,first segment,42,3,Y
+vir,vir,first segment,43,3,N
+vir,vir,first segment,44,3,N
+vir,vir,first segment,45,3,Y
+vir,vir,first segment,46,3,Y
+vir,vir,first segment,47,3,Y
+vir,vir,first segment,48,3,Y
+vir,vir,first segment,49,3,Y
+vir,vir,first segment,50,3,Y
+vir,vir,first segment,51,3,Y
+vir,vir,first segment,52,3,Y
+vir,vir,first segment,53,3,Y
+vir,vir,first segment,54,3,Y
+vir,vir,first segment,55,3,Y
+vir,vir,first segment,56,3,Y
+vir,vir,first segment,57,3,Y
+vir,vir,first segment,58,3,Y
+vir,vir,first segment,59,3,Y
+vir,vir,first segment,60,3,Y
+vir,nov,intact,41,3,N
+vir,nov,intact,42,3,N
+vir,nov,intact,43,3,N
+vir,nov,intact,44,3,N
+vir,nov,intact,45,3,N
+vir,nov,intact,46,3,N
+vir,nov,intact,47,3,N
+vir,nov,intact,48,3,N
+vir,nov,intact,49,3,N
+vir,nov,intact,50,3,N
+vir,nov,intact,51,3,N
+vir,nov,intact,52,3,N
+vir,nov,intact,53,3,N
+vir,nov,intact,54,3,N
+vir,nov,intact,55,3,N
+vir,nov,intact,56,3,Y
+vir,nov,intact,57,3,N
+vir,nov,intact,58,3,N
+vir,nov,intact,59,3,N
+vir,nov,intact,60,3,N
+vir,nov,removed,41,3,Y
+vir,nov,removed,42,3,Y
+vir,nov,removed,43,3,Y
+vir,nov,removed,44,3,Y
+vir,nov,removed,45,3,Y
+vir,nov,removed,46,3,Y
+vir,nov,removed,47,3,Y
+vir,nov,removed,48,3,Y
+vir,nov,removed,49,3,Y
+vir,nov,removed,50,3,Y
+vir,nov,removed,51,3,N
+vir,nov,removed,52,3,N
+vir,nov,removed,53,3,N
+vir,nov,removed,54,3,N
+vir,nov,removed,55,3,Y
+vir,nov,removed,56,3,Y
+vir,nov,removed,57,3,Y
+vir,nov,removed,58,3,Y
+vir,nov,removed,59,3,Y
+vir,nov,removed,60,3,Y
+vir,nov,first segment,41,3,N
+vir,nov,first segment,42,3,Y
+vir,nov,first segment,43,3,Y
+vir,nov,first segment,44,3,Y
+vir,nov,first segment,45,3,Y
+vir,nov,first segment,46,3,Y
+vir,nov,first segment,47,3,Y
+vir,nov,first segment,48,3,N
+vir,nov,first segment,49,3,Y
+vir,nov,first segment,50,3,N
+vir,nov,first segment,51,3,N
+vir,nov,first segment,52,3,Y
+vir,nov,first segment,53,3,N
+vir,nov,first segment,54,3,Y
+vir,nov,first segment,55,3,Y
+vir,nov,first segment,56,3,Y
+vir,nov,first segment,57,3,Y
+vir,nov,first segment,58,3,N
+vir,nov,first segment,59,3,Y
+vir,nov,first segment,60,3,N
+vir,vir,intact,61,4,Y
+vir,vir,intact,62,4,Y
+vir,vir,intact,63,4,Y
+vir,vir,intact,64,4,Y
+vir,vir,intact,65,4,Y
+vir,vir,intact,66,4,Y
+vir,vir,intact,67,4,Y
+vir,vir,intact,68,4,Y
+vir,vir,intact,69,4,Y
+vir,vir,intact,70,4,Y
+vir,vir,intact,71,4,Y
+vir,vir,intact,72,4,Y
+vir,vir,intact,73,4,Y
+vir,vir,intact,74,4,Y
+vir,vir,intact,75,4,Y
+vir,vir,intact,76,4,Y
+vir,vir,intact,77,4,Y
+vir,vir,intact,78,4,Y
+vir,vir,intact,79,4,Y
+vir,vir,intact,80,4,Y
+vir,vir,removed,61,4,Y
+vir,vir,removed,62,4,Y
+vir,vir,removed,63,4,Y
+vir,vir,removed,64,4,N
+vir,vir,removed,65,4,Y
+vir,vir,removed,66,4,Y
+vir,vir,removed,67,4,Y
+vir,vir,removed,68,4,Y
+vir,vir,removed,69,4,Y
+vir,vir,removed,70,4,Y
+vir,vir,removed,71,4,Y
+vir,vir,removed,72,4,Y
+vir,vir,removed,73,4,N
+vir,vir,removed,74,4,Y
+vir,vir,removed,75,4,N
+vir,vir,removed,76,4,Y
+vir,vir,removed,77,4,Y
+vir,vir,removed,78,4,Y
+vir,vir,removed,79,4,Y
+vir,vir,removed,80,4,Y
+vir,vir,first segment,61,4,Y
+vir,vir,first segment,62,4,Y
+vir,vir,first segment,63,4,Y
+vir,vir,first segment,64,4,Y
+vir,vir,first segment,65,4,Y
+vir,vir,first segment,66,4,Y
+vir,vir,first segment,67,4,Y
+vir,vir,first segment,68,4,Y
+vir,vir,first segment,69,4,Y
+vir,vir,first segment,70,4,Y
+vir,vir,first segment,71,4,Y
+vir,vir,first segment,72,4,Y
+vir,vir,first segment,73,4,Y
+vir,vir,first segment,74,4,Y
+vir,vir,first segment,75,4,Y
+vir,vir,first segment,76,4,N
+vir,vir,first segment,77,4,Y
+vir,vir,first segment,78,4,Y
+vir,vir,first segment,79,4,Y
+vir,vir,first segment,80,4,Y
+vir,nov,intact,61,4,N
+vir,nov,intact,62,4,N
+vir,nov,intact,63,4,Y
+vir,nov,intact,64,4,N
+vir,nov,intact,65,4,N
+vir,nov,intact,66,4,N
+vir,nov,intact,67,4,N
+vir,nov,intact,68,4,N
+vir,nov,intact,69,4,N
+vir,nov,intact,70,4,N
+vir,nov,intact,71,4,N
+vir,nov,intact,72,4,N
+vir,nov,intact,73,4,N
+vir,nov,intact,74,4,N
+vir,nov,intact,75,4,N
+vir,nov,intact,76,4,N
+vir,nov,intact,77,4,N
+vir,nov,intact,78,4,N
+vir,nov,intact,79,4,N
+vir,nov,intact,80,4,N
+vir,nov,removed,61,4,N
+vir,nov,removed,62,4,Y
+vir,nov,removed,63,4,N
+vir,nov,removed,64,4,Y
+vir,nov,removed,65,4,Y
+vir,nov,removed,66,4,Y
+vir,nov,removed,67,4,Y
+vir,nov,removed,68,4,Y
+vir,nov,removed,69,4,Y
+vir,nov,removed,70,4,N
+vir,nov,removed,71,4,Y
+vir,nov,removed,72,4,Y
+vir,nov,removed,73,4,N
+vir,nov,removed,74,4,Y
+vir,nov,removed,75,4,N
+vir,nov,removed,76,4,Y
+vir,nov,removed,77,4,N
+vir,nov,removed,78,4,Y
+vir,nov,removed,79,4,Y
+vir,nov,removed,80,4,N
+vir,nov,first segment,61,4,Y
+vir,nov,first segment,62,4,Y
+vir,nov,first segment,63,4,Y
+vir,nov,first segment,64,4,Y
+vir,nov,first segment,65,4,Y
+vir,nov,first segment,66,4,N
+vir,nov,first segment,67,4,Y
+vir,nov,first segment,68,4,Y
+vir,nov,first segment,69,4,Y
+vir,nov,first segment,70,4,Y
+vir,nov,first segment,71,4,Y
+vir,nov,first segment,72,4,N
+vir,nov,first segment,73,4,Y
+vir,nov,first segment,74,4,Y
+vir,nov,first segment,75,4,Y
+vir,nov,first segment,76,4,Y
+vir,nov,first segment,77,4,N
+vir,nov,first segment,78,4,N
+vir,nov,first segment,79,4,Y
+vir,nov,first segment,80,4,N
+vir,vir,intact,81,5,Y
+vir,vir,intact,82,5,Y
+vir,vir,intact,83,5,Y
+vir,vir,intact,84,5,Y
+vir,vir,intact,85,5,Y
+vir,vir,intact,86,5,Y
+vir,vir,intact,87,5,Y
+vir,vir,intact,88,5,Y
+vir,vir,intact,89,5,Y
+vir,vir,intact,90,5,Y
+vir,vir,intact,91,5,Y
+vir,vir,intact,92,5,Y
+vir,vir,intact,93,5,Y
+vir,vir,intact,94,5,Y
+vir,vir,intact,95,5,Y
+vir,vir,intact,96,5,Y
+vir,vir,intact,97,5,Y
+vir,vir,intact,98,5,Y
+vir,vir,intact,99,5,Y
+vir,vir,intact,100,5,Y
+vir,vir,removed,81,5,Y
+vir,vir,removed,82,5,Y
+vir,vir,removed,83,5,Y
+vir,vir,removed,84,5,Y
+vir,vir,removed,85,5,Y
+vir,vir,removed,86,5,Y
+vir,vir,removed,87,5,Y
+vir,vir,removed,88,5,N
+vir,vir,removed,89,5,N
+vir,vir,removed,90,5,Y
+vir,vir,removed,91,5,Y
+vir,vir,removed,92,5,Y
+vir,vir,removed,93,5,Y
+vir,vir,removed,94,5,N
+vir,vir,removed,95,5,Y
+vir,vir,removed,96,5,Y
+vir,vir,removed,97,5,Y
+vir,vir,removed,98,5,Y
+vir,vir,removed,99,5,Y
+vir,vir,removed,100,5,Y
+vir,vir,first segment,81,5,Y
+vir,vir,first segment,82,5,Y
+vir,vir,first segment,83,5,Y
+vir,vir,first segment,84,5,Y
+vir,vir,first segment,85,5,Y
+vir,vir,first segment,86,5,Y
+vir,vir,first segment,87,5,Y
+vir,vir,first segment,88,5,Y
+vir,vir,first segment,89,5,Y
+vir,vir,first segment,90,5,Y
+vir,vir,first segment,91,5,N
+vir,vir,first segment,92,5,Y
+vir,vir,first segment,93,5,Y
+vir,vir,first segment,94,5,Y
+vir,vir,first segment,95,5,N
+vir,vir,first segment,96,5,Y
+vir,vir,first segment,97,5,Y
+vir,vir,first segment,98,5,Y
+vir,vir,first segment,99,5,Y
+vir,vir,first segment,100,5,Y
+vir,nov,intact,81,5,N
+vir,nov,intact,82,5,N
+vir,nov,intact,83,5,N
+vir,nov,intact,84,5,N
+vir,nov,intact,85,5,N
+vir,nov,intact,86,5,Y
+vir,nov,intact,87,5,N
+vir,nov,intact,88,5,N
+vir,nov,intact,89,5,Y
+vir,nov,intact,90,5,N
+vir,nov,intact,91,5,N
+vir,nov,intact,92,5,N
+vir,nov,intact,93,5,N
+vir,nov,intact,94,5,N
+vir,nov,intact,95,5,N
+vir,nov,intact,96,5,N
+vir,nov,intact,97,5,N
+vir,nov,intact,98,5,N
+vir,nov,intact,99,5,N
+vir,nov,intact,100,5,Y
+vir,nov,removed,81,5,Y
+vir,nov,removed,82,5,Y
+vir,nov,removed,83,5,N
+vir,nov,removed,84,5,Y
+vir,nov,removed,85,5,Y
+vir,nov,removed,86,5,N
+vir,nov,removed,87,5,N
+vir,nov,removed,88,5,Y
+vir,nov,removed,89,5,Y
+vir,nov,removed,90,5,Y
+vir,nov,removed,91,5,Y
+vir,nov,removed,92,5,Y
+vir,nov,removed,93,5,Y
+vir,nov,removed,94,5,Y
+vir,nov,removed,95,5,Y
+vir,nov,removed,96,5,N
+vir,nov,removed,97,5,Y
+vir,nov,removed,98,5,N
+vir,nov,removed,99,5,Y
+vir,nov,removed,100,5,Y
+vir,nov,first segment,81,5,Y
+vir,nov,first segment,82,5,Y
+vir,nov,first segment,83,5,Y
+vir,nov,first segment,84,5,Y
+vir,nov,first segment,85,5,Y
+vir,nov,first segment,86,5,Y
+vir,nov,first segment,87,5,N
+vir,nov,first segment,88,5,N
+vir,nov,first segment,89,5,Y
+vir,nov,first segment,90,5,Y
+vir,nov,first segment,91,5,N
+vir,nov,first segment,92,5,Y
+vir,nov,first segment,93,5,Y
+vir,nov,first segment,94,5,Y
+vir,nov,first segment,95,5,Y
+vir,nov,first segment,96,5,N
+vir,nov,first segment,97,5,Y
+vir,nov,first segment,98,5,Y
+vir,nov,first segment,99,5,Y
+vir,nov,first segment,100,5,N
+vir,vir,intact,101,6,Y
+vir,vir,intact,102,6,Y
+vir,vir,intact,103,6,Y
+vir,vir,intact,104,6,Y
+vir,vir,intact,105,6,Y
+vir,vir,intact,106,6,Y
+vir,vir,intact,107,6,Y
+vir,vir,intact,108,6,Y
+vir,vir,intact,109,6,Y
+vir,vir,intact,110,6,Y
+vir,vir,intact,111,6,Y
+vir,vir,intact,112,6,Y
+vir,vir,intact,113,6,Y
+vir,vir,intact,114,6,Y
+vir,vir,intact,115,6,Y
+vir,vir,intact,116,6,Y
+vir,vir,intact,117,6,Y
+vir,vir,intact,118,6,Y
+vir,vir,intact,119,6,Y
+vir,vir,intact,120,6,Y
+vir,vir,removed,101,6,Y
+vir,vir,removed,102,6,Y
+vir,vir,removed,103,6,Y
+vir,vir,removed,104,6,N
+vir,vir,removed,105,6,Y
+vir,vir,removed,106,6,N
+vir,vir,removed,107,6,Y
+vir,vir,removed,108,6,Y
+vir,vir,removed,109,6,Y
+vir,vir,removed,110,6,Y
+vir,vir,removed,111,6,Y
+vir,vir,removed,112,6,Y
+vir,vir,removed,113,6,Y
+vir,vir,removed,114,6,Y
+vir,vir,removed,115,6,Y
+vir,vir,removed,116,6,Y
+vir,vir,removed,117,6,N
+vir,vir,removed,118,6,N
+vir,vir,removed,119,6,Y
+vir,vir,removed,120,6,Y
+vir,vir,first segment,101,6,Y
+vir,vir,first segment,102,6,Y
+vir,vir,first segment,103,6,Y
+vir,vir,first segment,104,6,Y
+vir,vir,first segment,105,6,Y
+vir,vir,first segment,106,6,Y
+vir,vir,first segment,107,6,Y
+vir,vir,first segment,108,6,N
+vir,vir,first segment,109,6,Y
+vir,vir,first segment,110,6,N
+vir,vir,first segment,111,6,Y
+vir,vir,first segment,112,6,Y
+vir,vir,first segment,113,6,Y
+vir,vir,first segment,114,6,Y
+vir,vir,first segment,115,6,Y
+vir,vir,first segment,116,6,Y
+vir,vir,first segment,117,6,Y
+vir,vir,first segment,118,6,Y
+vir,vir,first segment,119,6,Y
+vir,vir,first segment,120,6,N
+vir,nov,intact,101,6,N
+vir,nov,intact,102,6,N
+vir,nov,intact,103,6,N
+vir,nov,intact,104,6,N
+vir,nov,intact,105,6,N
+vir,nov,intact,106,6,N
+vir,nov,intact,107,6,N
+vir,nov,intact,108,6,N
+vir,nov,intact,109,6,N
+vir,nov,intact,110,6,N
+vir,nov,intact,111,6,N
+vir,nov,intact,112,6,N
+vir,nov,intact,113,6,N
+vir,nov,intact,114,6,N
+vir,nov,intact,115,6,Y
+vir,nov,intact,116,6,N
+vir,nov,intact,117,6,N
+vir,nov,intact,118,6,N
+vir,nov,intact,119,6,N
+vir,nov,intact,120,6,N
+vir,nov,removed,101,6,Y
+vir,nov,removed,102,6,Y
+vir,nov,removed,103,6,Y
+vir,nov,removed,104,6,Y
+vir,nov,removed,105,6,Y
+vir,nov,removed,106,6,Y
+vir,nov,removed,107,6,Y
+vir,nov,removed,108,6,N
+vir,nov,removed,109,6,Y
+vir,nov,removed,110,6,N
+vir,nov,removed,111,6,Y
+vir,nov,removed,112,6,Y
+vir,nov,removed,113,6,Y
+vir,nov,removed,114,6,N
+vir,nov,removed,115,6,N
+vir,nov,removed,116,6,N
+vir,nov,removed,117,6,N
+vir,nov,removed,118,6,Y
+vir,nov,removed,119,6,N
+vir,nov,removed,120,6,Y
+vir,nov,first segment,101,6,N
+vir,nov,first segment,102,6,Y
+vir,nov,first segment,103,6,Y
+vir,nov,first segment,104,6,N
+vir,nov,first segment,105,6,Y
+vir,nov,first segment,106,6,Y
+vir,nov,first segment,107,6,Y
+vir,nov,first segment,108,6,Y
+vir,nov,first segment,109,6,Y
+vir,nov,first segment,110,6,Y
+vir,nov,first segment,111,6,N
+vir,nov,first segment,112,6,N
+vir,nov,first segment,113,6,Y
+vir,nov,first segment,114,6,Y
+vir,nov,first segment,115,6,Y
+vir,nov,first segment,116,6,Y
+vir,nov,first segment,117,6,Y
+vir,nov,first segment,118,6,N
+vir,nov,first segment,119,6,N
+vir,nov,first segment,120,6,Y

@@ -1,0 +1,19 @@
+# Path to PacBio assemblies and their HISAT indices.
+genomes:
+  Dvir:
+    fasta: '/home/aagarwal/genomes/Dvir/Dvir_AGI_RSII-ME_genomic_Chr.fna'
+    gtf: '/home/aagarwal/genomes/Dvir/Dvir_AGI_RSII-ME_genomic_Chr.gtf' 
+  Dnov:
+    fasta: '/home/aagarwal/genomes/Dnov/DnovPacBio_ncbi_muller.fasta'
+    gtf: '/home/aagarwal/genomes/Dnov/DnovPacBio_AGAT.gtf'
+    gene_attr: 'gene_name'
+
+# Path to a folder where final files will be written.
+OUT_DIR: '/home/aagarwal/Foreleg_RNASeq/multiple_genome_mapping/mappingoutput'
+
+# Path to a JSON file with samples and their corresponding FASTQ files.
+SAMPLES_JSON: '/home/aagarwal/Foreleg_RNASeq/samples_pe.json'
+
+# HISAT2 run-specific parameters
+hisat2_params:
+  extra: "-p 8 --rg-id {sample} --rg ID:{sample} --rg SM:{sample}"

@@ -1,0 +1,7 @@
+group1,group2,p.value,sig
+y_vir,vir,8.07 x 10^-39,***
+nov,vir,1.36 x 10^-39,***
+nov,y_vir,0.969,ns
+eb_nov,vir,0.226,ns
+eb_nov,y_vir,1.06 x 10^-31,***
+eb_nov,nov,3.44 x 10^-32,***

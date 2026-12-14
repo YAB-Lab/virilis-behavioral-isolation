@@ -1,0 +1,4 @@
+term,statistic,df,p.value,sig
+female,172.21,1,2.43 x 10^-39,***
+tarsi,1.696,2,0.428,ns
+female:tarsi,96.543,2,1.09 x 10^-21,***

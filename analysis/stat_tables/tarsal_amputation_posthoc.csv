@@ -1,0 +1,16 @@
+group1,group2,n,estimate,conf.low,conf.high,p.adj,p.value,sig
+nov_intact,nov_removed,240,23.643,11.06,54.96,2.2567384392311662e-23,2.26 x 10^-23,***
+nov_intact,nov_first segment,240,26.733,12.42,62.53,5.388630013637261e-25,5.39 x 10^-25,***
+nov_intact,vir_intact,240,Inf,252.39,Inf,1.0470203676123102e-54,1.05 x 10^-54,***
+nov_intact,vir_removed,240,67.157,28.57,172.13,6.9966793758752565e-37,7.00 x 10^-37,***
+nov_intact,vir_first segment,240,85.6,35.19,232.79,2.0586569019496477e-39,2.06 x 10^-39,***
+nov_removed,nov_first segment,240,1.132,0.62,2.07,0.7736510990770967,0.774,ns
+nov_removed,vir_intact,240,Inf,12.14,Inf,7.934295687468296e-12,7.93 x 10^-12,***
+nov_removed,vir_removed,240,2.87,1.42,6.06,0.0028855381246619917,0.003,**
+nov_removed,vir_first segment,240,3.686,1.74,8.3,4.688734649961113e-4,4.69 x 10^-4,***
+nov_first segment,vir_intact,240,Inf,10.69,Inf,9.161405715879763e-11,9.16 x 10^-11,***
+nov_first segment,vir_removed,240,2.536,1.24,5.38,0.010125078422156814,0.010,*
+nov_first segment,vir_first segment,240,3.257,1.53,7.37,0.0018173300014959243,0.002,**
+vir_intact,vir_removed,240,0,0,0.25,7.181605350336286e-5,7.18 x 10^-5,***
+vir_intact,vir_first segment,240,0,0,0.34,5.486144819433049e-4,5.49 x 10^-4,***
+vir_removed,vir_first segment,240,1.284,0.53,3.16,0.7323336932620098,0.732,ns
